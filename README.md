@@ -10,4 +10,4 @@ The results page displays the student's name, batch number, total marks, percent
 
 To run the project, install the required libraries with `pip install streamlit pandas` and start the app with `streamlit run main.py`. In the future, the project can be extended to save student records in a database or Excel file, upload marks for a whole batch at once, and download each student's report card as a PDF.
 
-Developed by Meka Sreya Reddy, Innomatics Research Labs, Batch 586.
+Developed by Meka Sreya Reddy, Innomatics Research Labs.
